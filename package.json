@@ -32,5 +32,16 @@
     "jest-environment-jsdom": "^30.5.1",
     "supertest": "^7.2.2",
     "tailwindcss": "^3.4.19"
+  },
+  "overrides": {
+    "@jest/reporters": {
+      "glob": "14.0.6"
+    },
+    "jest-config": {
+      "glob": "14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "14.0.6"
+    }
   }
 }
